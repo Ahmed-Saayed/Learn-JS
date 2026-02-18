@@ -1,0 +1,58 @@
+h1{
+    color: blue;
+    border-style: outset;
+    border-width: 1cap;
+    border-right-width: 1cap;
+    border-radius: 1cm;
+}
+
+.photos img{
+    width: 200px;
+    height: 200px;
+}
+
+.main img{
+    width: 600px;
+    height: 600px;
+}
+
+#scroll{
+    width: 60px;
+    height: 60px;
+    right: 60px;
+    bottom: 60px;
+    background: rebeccapurple;
+    position: fixed;
+    cursor: pointer;
+    display: none;
+}
+
+#blue{
+    background-color: blue;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+#red{
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+#green{
+    background-color: green;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+#violet{
+    background-color: violet;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+
